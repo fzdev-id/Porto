@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b111a">
+  <meta name="description" content="Jasa pembuatan dan joki map Roblox untuk mewujudkan dunia game impianmu.">
+  <title>Fz Dev — Joki Map Roblox</title>
+  <script>
+    const introUrl = new URL(window.location.href);
+    if (introUrl.searchParams.get("intro") === "1") {
+      document.documentElement.classList.add("intro-pending");
+      introUrl.searchParams.delete("intro");
+      window.history.replaceState(null, "", introUrl.pathname + introUrl.search + introUrl.hash);
+    }
+  </script>
+  <link rel="icon" type="image/png" href="../assets/fz-dev-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/page-transition.js" defer></script>
+</head>
+<body class="home-page">
+  <div class="intro-overlay" aria-hidden="true">
+    <div class="intro-backdrop"></div>
+    <img class="intro-logo" src="../assets/fz-dev-logo.png" alt="">
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Fz Dev — Fauzan Development, ke Beranda">
+      <img src="../assets/fz-dev-logo.png" alt="Logo Fz Dev">
+      <span class="brand-name">Fauzan Development</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link active" href="#beranda">Beranda</a>
+      <a class="nav-link" href="layanan.html">Layanan</a>
+      <a class="nav-link" href="price-list.html">Price List</a>
+      <a class="nav-link" href="tentang.html">Tentang</a>
+    </nav>
+
+    <a class="header-cta" href="https://wa.me/6285394111230?text=Halo%20Fz%20Dev%2C%20saya%20ingin%20diskusi%20proyek%20Roblox." target="_blank" rel="noopener noreferrer">Chat WhatsApp <span aria-hidden="true">↗</span></a>
+    <a class="mobile-cta" href="https://wa.me/6285394111230?text=Halo%20Fz%20Dev%2C%20saya%20ingin%20diskusi%20proyek%20Roblox." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp">↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> JOKI &amp; PEMBUATAN MAP ROBLOX</p>
+        <h1>Map impianmu,<br>jadi <span class="headline-highlight">kenyataan.</span></h1>
+        <p class="hero-description">
+          Punya ide map keren tapi bingung mulai dari mana? Aku bantu bangun dunia Roblox yang seru, rapi, dan siap dimainkan.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#portofolio">Lihat portofolio <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#layanan"><span class="play-icon" aria-hidden="true">▶</span> Kenali layanan</a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack" aria-hidden="true">
+            <span class="avatar avatar-one">✦</span>
+            <span class="avatar avatar-two">◈</span>
+            <span class="avatar avatar-three">✧</span>
+          </div>
+          <p><strong>Ide kamu, prioritas utama.</strong><br>Dikerjakan dengan detail dan komunikasi jelas.</p>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="map-preview" data-map-preview role="group" aria-label="Pratinjau interaktif map Roblox">
+          <div class="map-toolbar" aria-hidden="true">
+            <div class="map-window-dots"><span></span><span></span><span></span></div>
+            <span class="map-toolbar-title">WORLD PREVIEW</span>
+            <span class="map-toolbar-status"><i></i> LIVE BUILD</span>
+          </div>
+          <div class="map-viewport">
+            <div class="map-ambient map-ambient-one"></div>
+            <div class="map-ambient map-ambient-two"></div>
+            <div class="map-grid"></div>
+            <svg class="map-scene" viewBox="0 0 760 460" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="map-top-gradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#263b4a"/>
+                  <stop offset="0.55" stop-color="#1b303e"/>
+                  <stop offset="1" stop-color="#14232f"/>
+                </linearGradient>
+                <linearGradient id="map-side-left" x1="0" y1="0" x2="1" y2="1">
+                  <stop stop-color="#243848"/>
+                  <stop offset="1" stop-color="#101b26"/>
+                </linearGradient>
+                <linearGradient id="map-side-right" x1="0" y1="0" x2="1" y2="1">
+                  <stop stop-color="#1c2b38"/>
+                  <stop offset="1" stop-color="#0b141e"/>
+                </linearGradient>
+                <linearGradient id="map-water" x1="0" y1="0" x2="1" y2="1">
+                  <stop stop-color="#1c667a"/>
+                  <stop offset="1" stop-color="#18394f"/>
+                </linearGradient>
+                <linearGradient id="map-building-roof" x1="0" y1="0" x2="1" y2="1">
+                  <stop stop-color="#a8d7e8"/>
+                  <stop offset="1" stop-color="#66899f"/>
+                </linearGradient>
+                <clipPath id="map-top-clip">
+                  <path d="M378 76 682 234 399 394 78 232Z"/>
+                </clipPath>
+                <filter id="map-shadow-blur" x="-30%" y="-30%" width="160%" height="180%">
+                  <feGaussianBlur stdDeviation="16"/>
+                </filter>
+              </defs>
+
+              <ellipse cx="388" cy="404" rx="252" ry="31" fill="#02070c" opacity=".58" filter="url(#map-shadow-blur)"/>
+              <path d="m78 232 321 162v34L78 266z" fill="url(#map-side-left)"/>
+              <path d="m399 394 283-160v34L399 428z" fill="url(#map-side-right)"/>
+              <path d="M378 76 682 234 399 394 78 232Z" fill="url(#map-top-gradient)" stroke="#82c5dc" stroke-opacity=".48" stroke-width="2"/>
+
+              <g clip-path="url(#map-top-clip)">
+                <path d="M113 237 225 173l66 34-112 65Z" fill="#28505a" opacity=".8"/>
+                <path d="m460 132 153 80-62 35-153-80Z" fill="url(#map-water)" opacity=".84"/>
+                <path d="M147 312c88-73 151-56 224-100 61-37 108-49 172-10" fill="none" stroke="#718494" stroke-width="27" stroke-linecap="round" opacity=".38"/>
+                <path d="M147 312c88-73 151-56 224-100 61-37 108-49 172-10" fill="none" stroke="#b3c4cf" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 11" opacity=".56"/>
+                <path class="map-route" d="M176 291c69-50 120-41 190-78 48-25 91-39 137-17" fill="none" stroke="#5bd5f5" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 10"/>
+                <path d="M205 167 377 257 573 146" fill="none" stroke="#8ab2c3" stroke-width="1" opacity=".18"/>
+                <path d="M221 338 385 246 581 348" fill="none" stroke="#8ab2c3" stroke-width="1" opacity=".18"/>
+
+                <g class="map-tree" transform="translate(183 213)">
+                  <path d="m0 22 17-9 17 9-17 10Z" fill="#759b89"/>
+                  <path d="m0 22 17 10v17L0 39Z" fill="#3c635c"/>
+                  <path d="m17 32 17-10v17L17 49Z" fill="#294a48"/>
+                  <path d="m7 18 10-17 10 17-10 7Z" fill="#7eb49c"/>
+                  <path d="m17 25 10-7-10-17Z" fill="#4d8377"/>
+                </g>
+                <g class="map-tree map-tree-small" transform="translate(527 244)">
+                  <path d="m0 18 14-8 14 8-14 8Z" fill="#759b89"/>
+                  <path d="m0 18 14 8v14L0 32Z" fill="#3c635c"/>
+                  <path d="m14 26 14-8v14l-14 8Z" fill="#294a48"/>
+                  <path d="m6 15 8-14 8 14-8 6Z" fill="#7eb49c"/>
+                  <path d="m14 21 8-6-8-14Z" fill="#4d8377"/>
+                </g>
+                <g class="map-tree map-tree-small" transform="translate(254 303)">
+                  <path d="m0 18 14-8 14 8-14 8Z" fill="#759b89"/>
+                  <path d="m0 18 14 8v14L0 32Z" fill="#3c635c"/>
+                  <path d="m14 26 14-8v14l-14 8Z" fill="#294a48"/>
+                  <path d="m6 15 8-14 8 14-8 6Z" fill="#7eb49c"/>
+                  <path d="m14 21 8-6-8-14Z" fill="#4d8377"/>
+                </g>
+              </g>
+
+              <g class="map-building" transform="translate(319 133)">
+                <path d="m0 54 62-34 62 34-62 35Z" fill="url(#map-building-roof)"/>
+                <path d="M0 54 62 89v104L0 158Z" fill="#536e80"/>
+                <path d="m62 89 62-35v104l-62 35Z" fill="#344b5e"/>
+                <path d="m25 58 37-20 37 20-37 21Z" fill="#283f51" opacity=".76"/>
+                <path d="m16 103 20 11v28l-20-11Z" fill="#87d8e9" opacity=".72"/>
+                <path d="m76 111 19-11v27l-19 11Z" fill="#9adcf0" opacity=".62"/>
+                <path d="m48 152 23 13v28l-23-13Z" fill="#152331"/>
+              </g>
+              <g class="map-building map-building-small" transform="translate(452 211)">
+                <path d="m0 27 33-18 33 18-33 19Z" fill="#91b5c5"/>
+                <path d="M0 27 33 46v56L0 83Z" fill="#526b7b"/>
+                <path d="m33 46 33-19v56l-33 19Z" fill="#344a5a"/>
+                <path d="m13 34 20-11 20 11-20 12Z" fill="#d0e0e5" opacity=".7"/>
+              </g>
+              <circle class="map-spawn-ring" cx="239" cy="279" r="13" fill="none" stroke="#6de1ff" stroke-width="2"/>
+              <circle cx="239" cy="279" r="4" fill="#d8f8ff"/>
+              <path d="m78 232 321 162 283-160" fill="none" stroke="#a9d8e6" stroke-opacity=".52" stroke-width="1.5"/>
+            </svg>
+            <div class="map-marker map-marker-spawn">
+              <button class="map-callout" type="button" aria-expanded="false" aria-controls="map-detail-spawn" data-map-toggle>
+                <i aria-hidden="true"></i> SPAWN POINT
+              </button>
+              <span class="map-tooltip" id="map-detail-spawn" role="status" hidden>Titik awal pemain masuk ke dalam map.</span>
+            </div>
+            <div class="map-marker map-marker-route">
+              <button class="map-callout" type="button" aria-expanded="false" aria-controls="map-detail-route" data-map-toggle>
+                <i aria-hidden="true"></i> CUSTOM ROUTE
+              </button>
+              <span class="map-tooltip" id="map-detail-route" role="status" hidden>Jalur penghubung antar-area dirancang agar mudah dijelajahi.</span>
+            </div>
+          </div>
+          <div class="map-footer" aria-hidden="true">
+            <span>WORLD 01 <i></i> MAP DESIGN</span>
+            <span>FZ DEV <b>↗</b></span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#layanan" class="scroll-hint"><span class="scroll-line"></span> GULIR UNTUK LIHAT</a>
+      <span class="hero-index">01 — 03</span>
+    </section>
+
+    <section class="quick-info" id="layanan">
+      <div class="info-heading">
+        <span class="section-kicker">DARI IDE JADI DUNIA</span>
+        <h2>Mulai dari konsep,<br><span>berakhir di pengalaman.</span></h2>
+      </div>
+      <p class="info-description">Map yang bagus bukan cuma enak dilihat—tapi juga bikin pemain betah menjelajah. Yuk, wujudkan konsep map kamu bareng-bareng.</p>
+      <a class="text-link" href="https://wa.me/6285394111230?text=Halo%20Fz%20Dev%2C%20saya%20ingin%20diskusi%20proyek%20Roblox." target="_blank" rel="noopener noreferrer">Ceritakan idemu <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="portfolio-preview" id="portofolio">
+      <div class="portfolio-heading">
+        <div>
+          <span class="section-kicker">SHOWCASE DI TIKTOK</span>
+          <h2>Joki Map <span>Showcase.</span></h2>
+        </div>
+        <p>Beberapa hasil project map Roblox yang pernah dikerjakan.</p>
+        <a class="text-link tiktok-playlist-link" href="https://www.tiktok.com/@fzdev.id/playlist/Joki%20Map-7603768351877942024" target="_blank" rel="noopener noreferrer">
+          Lihat playlist di TikTok <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="tiktok-grid" aria-label="Showcase post TikTok Joki Map">
+        <article class="showcase-card">
+          <h3>Project Client — Addin Club</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7603727653438344456?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Map — Project Client Addin Club" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/photo/7603727653438344456" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>Project Client — Shibuya Club</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7603742319896038664?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Map — Project Client Shibuya Club" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/photo/7603742319896038664" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>Project Client — Mount Celesta</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7603739749320248583?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Map — Project Client Mount Celesta" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/photo/7603739749320248583" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>Project Client — BlueNight Club</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7603735228686847240?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Map — Project Client BlueNight Club" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/photo/7603735228686847240" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>Project Client — Shibuya Club</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7603730876265991442?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Map — Project Client Shibuya Club" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/photo/7603730876265991442" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="portfolio-preview" id="showcase-scripting">
+      <div class="portfolio-heading">
+        <div>
+          <span class="section-kicker">SHOWCASE DI TIKTOK</span>
+          <h2>Joki Scripting <span>Showcase.</span></h2>
+        </div>
+        <p>Contoh project dan sistem scripting Roblox yang pernah dikerjakan.</p>
+        <a class="text-link tiktok-playlist-link" href="https://www.tiktok.com/@fzdev.id/playlist/List%20script-7546613863846071048" target="_blank" rel="noopener noreferrer">
+          Lihat playlist di TikTok <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="tiktok-grid" aria-label="Showcase post TikTok Joki Scripting">
+        <article class="showcase-card">
+          <h3>CarrySystem V2</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7544101281804094738?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Scripting — CarrySystem V2" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/video/7544101281804094738" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>CarrySystem Client</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7541601843122670856?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Scripting — CarrySystem Client" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/video/7541601843122670856" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>Project Client Scripting</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7541110443079699720?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Scripting — Project Client" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/video/7541110443079699720" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>Carry System Sederhana</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7538132381014756629?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Scripting — Carry System Sederhana" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/video/7538132381014756629" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>VIP Tools &amp; Effects</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7550008469567425813?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Scripting — VIP Tools dan Effects" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/video/7550008469567425813" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>Summit Kit</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7614143662456343828?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Joki Scripting — Summit Kit" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/video/7614143662456343828" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="portfolio-preview" id="showcase-ugc">
+      <div class="portfolio-heading">
+        <div>
+          <span class="section-kicker">SHOWCASE DI TIKTOK</span>
+          <h2>Jasa UGC <span>Showcase.</span></h2>
+        </div>
+        <p>Contoh custom UGC Roblox, mulai dari 100K.</p>
+        <a class="text-link tiktok-playlist-link" href="https://www.tiktok.com/@fzdev.id/playlist/UGC-7708301329898162965" target="_blank" rel="noopener noreferrer">
+          Lihat playlist di TikTok <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="tiktok-grid" aria-label="Showcase post TikTok Jasa UGC">
+        <article class="showcase-card">
+          <h3>Custom UGC Roblox — Showcase 01</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7708300921452760340?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Jasa UGC Roblox — Showcase 01" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/video/7708300921452760340" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>Custom UGC Roblox — Showcase 02</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7708300459991174401?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Jasa UGC Roblox — Showcase 02" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/video/7708300459991174401" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="showcase-card">
+          <h3>Custom UGC Roblox — Showcase 03</h3>
+          <div class="tiktok-frame">
+            <iframe data-tiktok-player data-embed-src="https://www.tiktok.com/player/v1/7708299124436716820?description=1&amp;music_info=0&amp;volume_control=0&amp;autoplay=0&amp;force_muted=1" src="about:blank" title="TikTok Jasa UGC Roblox — Showcase 03" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <a class="showcase-link" href="https://www.tiktok.com/@fzdev.id/video/7708299124436716820" target="_blank" rel="noopener noreferrer">Buka post di TikTok <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <footer id="tentang">
+      <span>© 2026 Fz Dev</span>
+      <span>Map Roblox | Scripting | UGC</span>
+      <span><a href="https://wa.me/6285394111230?text=Halo%20Fz%20Dev%2C%20saya%20ingin%20diskusi%20proyek%20Roblox." target="_blank" rel="noopener noreferrer">WhatsApp: 0853 9411 1230</a></span>
+    </footer>
+  </main>
+  <a class="whatsapp-float" href="https://wa.me/6285394111230?text=Halo%20Fz%20Dev%2C%20saya%20ingin%20diskusi%20proyek%20Roblox." target="_blank" rel="noopener noreferrer" aria-label="Hubungi Fz Dev melalui WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+      <path d="M20.2 11.6a8.2 8.2 0 0 1-12.1 7.2L3.8 20l1.2-4.2a8.2 8.2 0 1 1 15.2-4.2Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M8.1 7.8c.2-.5.5-.7.8-.7h.6c.2 0 .4.2.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4-.1.6.6 1.1 1.6 2.1 2.7 2.7.2.1.4.1.6-.1l.7-.7c.2-.2.4-.2.6-.1l1.8.8c.3.1.4.3.4.5v.6c-.1.4-.3.7-.7.9-.5.3-1.1.5-1.8.4-1.3-.1-2.7-.8-4.1-2.2-1.3-1.3-2-2.7-2.1-4-.1-.7.1-1.3.5-1.8Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>Chat WhatsApp</span>
+  </a>
+  <script src="../js/script.js" defer></script>
+</body>
+</html>
